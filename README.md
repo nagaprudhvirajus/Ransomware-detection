@@ -1,24 +1,64 @@
-Ransomware Detection Using Machine Learning
+Adaptive Hybrid Intrusion Detection System (IDS)
 Overview
 
-This project aims to develop a Ransomware Detection System that leverages Machine Learning and Exploratory Data Analysis (EDA). Built with Python (for data collection, analysis, and ML) and Java (for real-time monitoring and system integration), the system detects ransomware activity based on abnormal system behavior like file encryption and suspicious process execution.
+This project presents an Adaptive Hybrid Intrusion Detection System (IDS), which combines advanced machine learning techniques to enhance the accuracy and effectiveness of network intrusion detection. By minimizing false positives and false negatives, this IDS can adapt to sophisticated and evolving cyberattacks, providing a robust defense mechanism.
 
-Features
+Key Technologies & Algorithms
 
-Data Collection: Monitors system logs, processes, and network traffic to gather data indicative of ransomware behavior.
+The IDS framework evaluates and integrates several machine learning techniques:
 
-Exploratory Data Analysis (EDA): Analyzes system data to identify patterns and features that can be used to differentiate between normal and malicious activities.
+Traditional Classifiers:
 
-Machine Learning: Trains a machine learning model (e.g., Random Forest) to classify behaviors as ransomware or benign.
+Naive Bayes
 
-Java Integration: Uses Java to monitor system processes in real time and interfaces with the Python backend to trigger alerts if ransomware is detected.
+Support Vector Machine (SVM)
 
-Real-time Detection: Constantly monitors for suspicious activity and immediately alerts the user when ransomware-like behavior is identified.
+Decision Tree
 
-Technologies
+Random Forest
 
-Python: Data processing (pandas, numpy), machine learning (scikit-learn), and visualization (matplotlib, seaborn).
+Ensemble Methods:
 
-Java: System monitoring, integration with Python via Py4J or similar tools.
+Gradient Boosting
 
-Machine Learning: Random Forest classifier for behavior-based ransomware detection.
+XGBoost
+
+Deep Learning:
+
+Deep Neural Networks (DNN)
+
+Additionally, a Hybrid Model combines Random Forest, XGBoost, and DNN components to achieve superior detection results.
+
+Feature Optimization
+
+Principal Component Analysis (PCA): Used to reduce feature dimensionality while maintaining critical information.
+
+Recursive Feature Elimination (RFE): An optimization technique for selecting the most relevant features, improving both computational efficiency and detection accuracy.
+
+Datasets Used
+
+The system was evaluated using the following benchmark datasets:
+
+NSL-KDD: A refined version of the KDD Cup 99 dataset, widely used for evaluating IDS systems.
+
+KDD CUP 99: A benchmark dataset that includes a wide range of attack scenarios for testing IDS effectiveness.
+
+Objectives
+
+Minimize False Positives/Negatives: Improve detection accuracy while minimizing incorrect alerts.
+
+Evaluate Multiple Algorithms: Compare the performance of traditional classifiers, ensemble techniques, and deep learning models.
+
+Hybrid Approach: Combine various machine learning models to optimize detection performance and scalability.
+
+Scalability: Create an IDS framework that can scale with complex and evolving network environments.
+
+Model Performance
+
+The system was rigorously evaluated on the NSL-KDD and KDD Cup 99 datasets, and the results showed:
+
+Peak Accuracy: 97%
+
+False Positive Rate: As low as 2%
+
+The Hybrid Model outperformed traditional classifiers in most attack categories.
