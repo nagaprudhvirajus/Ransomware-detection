@@ -1,11 +1,13 @@
-Adaptive Hybrid Intrusion Detection System (IDS)
+Supervised Machine Learning-Based Digital
+Forensics for Early Ransomware Detection on
+Endpoint Systems
 Overview
 
-This project presents an Adaptive Hybrid Intrusion Detection System (IDS), which combines advanced machine learning techniques to enhance the accuracy and effectiveness of network intrusion detection. By minimizing false positives and false negatives, this IDS can adapt to sophisticated and evolving cyberattacks, providing a robust defense mechanism.
+This project presents an Supervised Machine Learning-Based Digital Forensics (Ransomware Detection ), which combines advanced machine learning techniques to enhance the accuracy and effectiveness of network Ransomware detection. By minimizing false positives and false negatives, this Ransomware Detection  can adapt to sophisticated and evolving cyberattacks, providing a robust defense mechanism.
 
 Key Technologies & Algorithms
 
-The IDS framework evaluates and integrates several machine learning techniques:
+The Ransomware Detection  framework evaluates and integrates several machine learning techniques:
 
 Traditional Classifiers:
 
@@ -39,9 +41,9 @@ Datasets Used
 
 The system was evaluated using the following benchmark datasets:
 
-NSL-KDD: A refined version of the KDD Cup 99 dataset, widely used for evaluating IDS systems.
+NSL-KDD: A refined version of the KDD Cup 99 dataset, widely used for evaluating Ransomware Detection  systems.
 
-KDD CUP 99: A benchmark dataset that includes a wide range of attack scenarios for testing IDS effectiveness.
+KDD CUP 99: A benchmark dataset that includes a wide range of attack scenarios for testing Ransomware Detection  effectiveness.
 
 Objectives
 
@@ -51,7 +53,7 @@ Evaluate Multiple Algorithms: Compare the performance of traditional classifiers
 
 Hybrid Approach: Combine various machine learning models to optimize detection performance and scalability.
 
-Scalability: Create an IDS framework that can scale with complex and evolving network environments.
+Scalability: Create an Ransomware Detection  framework that can scale with complex and evolving network environments.
 
 Model Performance
 
